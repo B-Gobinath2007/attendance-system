@@ -1,0 +1,17 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--bg-primary);
+}
+
+.layout-main {
+  flex: 1;
+  overflow-y: auto;
+  background: var(--bg-primary);
+  transition: margin-left 0.3s ease;
+}
+
+.layout.collapsed .layout-main {
+  margin-left: 0;
+}
